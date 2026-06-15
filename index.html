@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fake News y Uso Ético Digital</title>
+  <!-- Íconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f9f9fb;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #1abc9c, #16a085);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #2c3e50;
+      flex-wrap: wrap;
+    }
+    nav button {
+      background: none;
+      border: none;
+      color: white;
+      padding: 15px 20px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+    nav button:hover {
+      background: #1abc9c;
+    }
+    section {
+      padding: 50px 20px;
+      display: none;
+      animation: fadeIn 0.5s;
+    }
+    section.active {
+      display: block;
+    }
+    section:nth-child(even) {
+      background: #eef2f3;
+    }
+    h2 {
+      color: #2c3e50;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+    .content {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .content img {
+      max-width: 350px;
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .content div {
+      flex: 1;
+      min-width: 250px;
+    }
+    ul, ol {
+      padding-left: 20px;
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    i {
+      color: #16a085;
+      margin-right: 8px;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1><i class="fas fa-exclamation-triangle"></i> Manipulación Informativa y Fake News</h1>
+    <p>Aprende a detectar noticias falsas y a usar la información digital de manera ética</p>
+  </header>
+
+  <nav>
+    <button onclick="mostrarSeccion('intro')"><i class="fas fa-info-circle"></i> Introducción</button>
+    <button onclick="mostrarSeccion('tipos')"><i class="fas fa-newspaper"></i> Tipos</button>
+    <button onclick="mostrarSeccion('consecuencias')"><i class="fas fa-exclamation-circle"></i> Consecuencias</button>
+    <button onclick="mostrarSeccion('etica')"><i class="fas fa-balance-scale"></i> Uso Ético</button>
+    <button onclick="mostrarSeccion('recursos')"><i class="fas fa-tools"></i> Recursos</button>
+    <button onclick="mostrarSeccion('normativas')"><i class="fas fa-gavel"></i> Normativas</button>
+    <button onclick="mostrarSeccion('referencias')"><i class="fas fa-book"></i> Referencias</button>
+  </nav>
+
+  <main>
+    <section id="intro" class="active">
+      <h2><i class="fas fa-lightbulb"></i> Introducción</h2>
+      <div class="content">
+        <div>
+          <p>
+            La <b>manipulación informativa</b> es una práctica que busca influir en la opinión pública 
+            mediante noticias falsas o incompletas. En la era digital, estas prácticas se han 
+            multiplicado debido a la velocidad con la que circula la información.
+          </p>
+        </div>
+        <img src="img/intro.jpg" alt="Persona leyendo noticias en el celular">
+      </div>
+    </section>
+
+    <section id="tipos">
+      <h2><i class="fas fa-clone"></i> Tipos de Noticias Falsas</h2>
+      <div class="content">
+        <div>
+          <ul>
+            <li><b>Clickbait:</b> Títulos exagerados para atraer clics.</li>
+            <li><b>Desinformación:</b> Noticias creadas con intención de manipular.</li>
+            <li><b>Rumores virales:</b> Información sin pruebas que se difunde rápidamente.</li>
+          </ul>
+        </div>
+        <img src="img/fake_news.jpg" alt="Ejemplo de noticias falsas en internet">
+      </div>
+    </section>
+
+    <section id="consecuencias">
+      <h2><i class="fas fa-user-friends"></i> Consecuencias</h2>
+      <div class="content">
+        <div>
+          <p>
+            La <b>desinformación</b> puede causar:
+          </p>
+          <ol>
+            <li>Confusión en la sociedad.</li>
+            <li>Pérdida de confianza en los medios.</li>
+            <li>Problemas legales por difamación o fraude.</li>
+            <li>Aumento de la polarización social.</li>
+          </ol>
+        </div>
+        <img src="img/consecuencias.jpg" alt="Personas discutiendo por desinformación">
+      </div>
+    </section>
+
+    <section id="etica">
+      <h2><i class="fas fa-shield-alt"></i> Uso Ético de Contenidos Digitales</h2>
+      <div class="content">
+        <div>
+          <ol>
+            <li>Verificar las fuentes antes de compartir.</li>
+            <li>Citar las referencias de forma adecuada.</li>
+            <li>No difundir rumores ni datos falsos.</li>
+            <li>Proteger la identidad digital propia y ajena.</li>
+          </ol>
+        </div>
+        <img src="img/etica.jpg" alt="Persona navegando de manera segura en internet">
+      </div>
+    </section>
+
+    <section id="recursos">
+      <h2><i class="fas fa-book-open"></i> Recursos de Verificación</h2>
+      <div class="content">
+        <div>
+          <ul>
+            <li><a href="https://www.factcheck.org/" target="_blank"><i class="fas fa-search"></i> FactCheck.org</a></li>
+            <li><a href="https://www.snopes.com/" target="_blank"><i class="fas fa-check-circle"></i> Snopes.com</a></li>
+            <li><i class="fas fa-globe"></i> Medios de comunicación confiables</li>
+            <li><i class="fas fa-lock"></i> Guías de ciberseguridad digital</li>
+          </ul>
+        </div>
+        <img src="img/recursos.jpg" alt="Herramientas de verificación online">
+      </div>
+    </section>
+
+    <!-- NUEVO APARTADO DE NORMATIVAS -->
+    <section id="normativas">
+      <h2><i class="fas fa-gavel"></i> Normativas en México</h2>
+      <div class="content">
+        <div>
+          <ol>
+            <li><b>Leyes o normas que regulan:</b> La Constitución Política (art. 6º y 7º sobre libertad de expresión y derecho a la información), la <i>Ley Federal de Protección al Consumidor</i>, la <i>Ley Federal de Telecomunicaciones y Radiodifusión</i>, y el <i>Código Penal Federal</i> en temas de difamación, fraude y ciberacoso.</li>
+            <li><b>Artículos y sanciones:</b> El <i>art. 6º</i> de la Constitución protege el derecho a la información veraz; el <i>art. 1916 del Código Civil Federal</i> establece indemnización por daño moral derivado de información falsa; y el <i>Código Penal Federal</i> prevé sanciones de 6 meses a 5 años de prisión y multas por difundir información fraudulenta que afecte a terceros.</li>
+            <li><b>Instituciones responsables:</b> Instituto Federal de Telecomunicaciones (IFT), Procuraduría Federal del Consumidor (PROFECO), Policía Cibernética, y la Fiscalía General de la República (FGR).</li>
+            <li><b>Datos o estadísticas:</b> Según el <i>INEGI</i> (2023), más del 65% de los internautas mexicanos han recibido noticias falsas en redes sociales; además, la <i>AMIPCI</i> reporta que 4 de cada 10 usuarios no verifican la información antes de compartirla.</li>
+            <li><b>Recomendaciones oficiales:</b> Verificar la fuente de las noticias, consultar medios oficiales, no difundir información no confirmada, denunciar fraudes digitales y proteger los datos personales.</li>
+          </ol>
+        </div>
+        <img src="img/normativas.jpg" alt="Normativas mexicanas sobre uso digital">
+      </div>
+    </section>
+
+    <!-- NUEVO APARTADO DE REFERENCIAS -->
+    <section id="referencias">
+      <h2><i class="fas fa-book"></i> Referencias Bibliográficas</h2>
+      <div class="content">
+        <div>
+          <ul>
+            <li>Constitución Política de los Estados Unidos Mexicanos. (2024). Cámara de Diputados del H. Congreso de la Unión. Recuperado de <a href="http://www.diputados.gob.mx" target="_blank">http://www.diputados.gob.mx</a></li>
+            <li>Código Penal Federal. (2024). Cámara de Diputados del H. Congreso de la Unión. Recuperado de <a href="http://www.diputados.gob.mx" target="_blank">http://www.diputados.gob.mx</a></li>
+            <li>Instituto Nacional de Estadística y Geografía (INEGI). (2023). Encuesta Nacional sobre Disponibilidad y Uso de Tecnologías de la Información en los Hogares (ENDUTIH).</li>
+            <li>Asociación Mexicana de Internet (AMIPCI). (2023). Estudio sobre Hábitos de los Usuarios de Internet en México.</li>
+            <li>Instituto Federal de Telecomunicaciones (IFT). (2023). Reportes y lineamientos sobre uso responsable de internet y medios digitales.</li>
+          </ul>
+          <br>
+          <p><b>Autores del proyecto:</b><br>
+          Damara Sofía Guerrero Romero<br>
+          Santiago Esaú Sebastián Tabaco</p>
+        </div>
+        <img src="img/referencias.jpg" alt="Referencias bibliográficas oficiales">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Proyecto Educativo - Noticias Falsas y Ética Digital</p>
+  </footer>
+
+  <script>
+    function mostrarSeccion(id) {
+      const secciones = document.querySelectorAll('section');
+      secciones.forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
+
